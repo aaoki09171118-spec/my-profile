@@ -1,0 +1,52 @@
+body {
+    font-family: Noto Sans Japanese;
+    font-size: 18px;
+}
+.header-inner {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 980px;
+    margin: 0 auto;
+    text-align: center;
+}
+a {
+    text-decoration: none;
+    color: black;
+}
+.home {
+    border: solid 1px black;
+    padding: 3px 19px;
+}
+nav {
+    font-size: 34px;
+    font-weight: bold;
+}
+nav > li{
+     text-decoration: none;   
+}
+.kv {
+    max-width: 100%;
+    margin: 0 auto;
+}
+.about {
+    width: 820px;
+    margin: 0 auto;
+    text-align: center;
+    margin-top: 50px;
+    font-size: 34px;
+}
+.flex-box {
+    display: flex;
+    justify-content: space-between;
+    text-align: left;
+    margin: 15px auto 0 auto;
+    font-size: 18px;
+
+}
+.asahina {
+    border-radius: 50%;
+    width: 280px;
+    height: 280px;
+}
